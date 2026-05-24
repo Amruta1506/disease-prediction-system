@@ -1,0 +1,11 @@
+Age,Gender,Fever,Cough,Headache,ChestPain,BP,Sugar,Disease
+25,Male,1,1,1,0,120,90,Flu
+45,Female,0,0,1,1,150,140,Heart Disease
+30,Male,1,1,0,0,110,85,Cold
+60,Female,0,0,1,1,170,180,Diabetes
+35,Male,1,0,1,0,130,100,Flu
+50,Female,0,1,0,1,160,150,Heart Disease
+28,Male,1,1,1,0,115,88,Cold
+65,Female,0,0,1,1,180,200,Diabetes
+40,Male,1,0,0,1,145,130,Heart Disease
+22,Female,1,1,1,0,118,92,Flu
